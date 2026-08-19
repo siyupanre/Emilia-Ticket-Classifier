@@ -458,30 +458,6 @@ fontSize = min(200, max(15, round(imageWidth / 25)));
 
 如果 MATLAB 已关闭或工作区被清空，则需要重新完整运行。
 
-## 上传 GitHub 时的隐私建议
-
-建议仓库中只上传：
-
-```text
-emilia_ticket_classifier_v5_fast.m
-README.md
-```
-
-不建议上传训练样本、目标票根、参考头像和运行结果。即使仓库目前是私有的，也建议避免提交可能包含个人信息或版权素材的图片。
-
-可以使用以下 `.gitignore`：
-
-```gitignore
-/sample/
-/target/
-/reference/
-/unreadable/
-/result*/
-*.mat
-*.asv
-Thumbs.db
-desktop.ini
-```
 
 ## 免责声明
 
